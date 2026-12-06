@@ -1,0 +1,14 @@
+//const age=30;
+ //age=20;
+//let age=30;
+//age=20;
+//const age=30;
+//const Age=20;
+//const myAge=30;
+//const value="hello";
+//const value=true;
+//let value;
+let value=30;
+console.log(typeof value);
+value="hello";
+console.log(typeof value);
