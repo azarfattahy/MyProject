@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title></title>
+    </head>
+    <body>
+        <h1 id="scriptid"> java script youtube channel</h1>
+        <p> روی دکمه زیر کلیک کنید تا یک عدد ایجاد شود</p>
+        <button onclick="generateRandomNumber()"> CLICK!</button>
+        <h2 id="Result"></h2>
+        <script>
+            function generateRandomNumber(){
+                var randomNumber=Math.floor(Math.random()*30)+1;
+                document.getElementById("Result").innerHTML=randomNumber;
+                //document.getElementById("script").innerHTML=Math.floor(Math.random()*51)+1;
+            }
+        </script>
+    </body>
+    </html>
