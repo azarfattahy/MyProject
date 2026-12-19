@@ -55,7 +55,6 @@ console.log(sorterNumbers);*/
 اَری ماشین ها را براساس تولید از جدید به قدیم مرتب کن
 
 */
-
 const cars=[
     {title:"pride", production:2017},
      {title:"benz", production:2022},
