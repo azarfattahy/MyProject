@@ -23,5 +23,6 @@ const Products=[
 {title:"e",price:6000},
 ];
 const Result=products.reduce
-((sum,car)=>sum+car.price,0)/Products.length;
+((sum,car)=>
+    sum+car.price,0)/Products.length;
 console.log(Result);
